@@ -3,16 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IRL Stats</title>
+<title>IRL Stats — your body has stats</title>
+<meta name="description" content="Strength, Cardio and Focus level up with real workouts from Apple Health and drop when you skip training.">
+<meta name="theme-color" content="#050607">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
-<h1>IRL Stats</h1>
-<p class="meta">Level up your real-life stats</p>
-<p>Three stats — Strength, Cardio and Focus — that level up with real workouts from Apple Health and drop when you skip training. Everything is calculated on your iPhone. No account, no servers, no ads, no tracking.</p>
-<p>Три характеристики — Сила, Кардио и Фокус — растут от реальных тренировок из Apple Health и падают, если пропускать. Всё считается на iPhone: без аккаунта, серверов, рекламы и трекинга.</p>
-<nav><a href="privacy/">Privacy Policy</a><a href="terms/">Terms of Use</a><a href="support/">Support</a></nav>
-</main>
+<body class="home">
+<header class="bar">
+  <a class="wordmark" href="./">IRL STATS</a>
+  <nav class="lang" aria-label="Language"><a href="#en">EN</a><a href="#ru">RU</a></nav>
+</header>
+
+<div class="l" lang="en">
+  <main class="home-main">
+    <div class="pitch">
+      <h1>Your body has stats.</h1>
+      <p class="lede">Strength, Cardio and Focus level up with real workouts from Apple Health and drop when you skip training. Everything is calculated on your iPhone: no account, no servers, no ads, no tracking.</p>
+    </div>
+    <div class="hud" aria-label="Example stats">
+      <div class="stat" style="--c: var(--strength)"><span>Strength</span><b>LVL 3</b><div class="levels"><i></i><i></i><i class="part" style="--p: 46%"></i><i class="empty"></i></div></div>
+      <div class="stat" style="--c: var(--cardio)"><span>Cardio</span><b>MAX</b><div class="levels"><i></i><i></i><i></i><i></i></div></div>
+      <div class="stat" style="--c: var(--focus)"><span>Focus</span><b>LVL 2</b><div class="levels"><i></i><i class="part" style="--p: 17%"></i><i class="empty"></i><i class="empty"></i></div></div>
+    </div>
+  </main>
+  <footer class="foot"><div class="foot-inner">
+    <nav class="docs" aria-label="Documents">
+      <a class="privacy" href="privacy/#en">Privacy policy</a>
+      <a class="terms" href="terms/#en">Terms of use</a>
+      <a class="support" href="support/#en">Support</a>
+    </nav>
+    <p class="small">IRL Stats by Mikhail Novitskii · <a href="mailto:ceo@mynomadvault.com">ceo@mynomadvault.com</a></p>
+  </div></footer>
+</div>
+
+<div class="l" lang="ru">
+  <main class="home-main">
+    <div class="pitch">
+      <h1>У твоего тела есть статы.</h1>
+      <p class="lede">Сила, Кардио и Фокус растут от реальных тренировок из Apple Health и падают, если пропускать. Всё считается на iPhone: без аккаунта, серверов, рекламы и трекинга.</p>
+    </div>
+    <div class="hud" aria-label="Пример характеристик">
+      <div class="stat" style="--c: var(--strength)"><span>Сила</span><b>УР 3</b><div class="levels"><i></i><i></i><i class="part" style="--p: 46%"></i><i class="empty"></i></div></div>
+      <div class="stat" style="--c: var(--cardio)"><span>Кардио</span><b>МАКС</b><div class="levels"><i></i><i></i><i></i><i></i></div></div>
+      <div class="stat" style="--c: var(--focus)"><span>Фокус</span><b>УР 2</b><div class="levels"><i></i><i class="part" style="--p: 17%"></i><i class="empty"></i><i class="empty"></i></div></div>
+    </div>
+  </main>
+  <footer class="foot"><div class="foot-inner">
+    <nav class="docs" aria-label="Документы">
+      <a class="privacy" href="privacy/#ru">Политика конфиденциальности</a>
+      <a class="terms" href="terms/#ru">Условия использования</a>
+      <a class="support" href="support/#ru">Поддержка</a>
+    </nav>
+    <p class="small">IRL Stats, разработчик Михаил Новицкий · <a href="mailto:ceo@mynomadvault.com">ceo@mynomadvault.com</a></p>
+  </div></footer>
+</div>
+<script src="site.js"></script>
 </body>
 </html>
